@@ -60,7 +60,7 @@ Currently exploring:
 
 ---
 
-*Building knowledge, connecting technology and creating opportunities.*## Hi there 👋
+*Building knowledge, connecting technology and creating opportunities.*
 
 <!--
 **pashi1978gbd/pashi1978gbd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
